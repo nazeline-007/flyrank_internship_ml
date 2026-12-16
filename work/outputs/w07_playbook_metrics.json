@@ -1,0 +1,23 @@
+{
+  "pages": 32676,
+  "clients": 22,
+  "base_rate": 0.13079936344717835,
+  "precision_at_10": 0.8,
+  "precision_at_50": 0.76,
+  "precision_at_100": 0.7,
+  "assumed_minutes_per_review": 10,
+  "reason_code_counts_top100": {
+    "VISIBILITY_CHECK": 58,
+    "LOW_CLICKS_WATCH": 41,
+    "SNIPPET_CHECK": 1
+  },
+  "monitoring_triggers": {
+    "p50_floor": 0.4,
+    "base_rate_reference": 0.131,
+    "base_rate_band": [
+      0.092,
+      0.175
+    ]
+  },
+  "seed": 42
+}
